@@ -1,0 +1,148 @@
+accession,genus,species,organism,split
+GCF_029772985.1,Bacillus,Bacillus stercoris,Bacillus stercoris,train
+GCF_004006435.1,Bacillus,Bacillus halotolerans,Bacillus halotolerans,train
+GCF_003667885.1,Bacillus,Bacillus vallismortis,Bacillus vallismortis,train
+GCF_019396925.1,Bacillus,Bacillus amyloliquefaciens,Bacillus amyloliquefaciens,train
+GCF_000015785.2,Bacillus,Bacillus velezensis,Bacillus velezensis FZB42,train
+GCF_024296885.1,Bacillus,Bacillus paranthracis,Bacillus paranthracis,test
+GCF_056776715.1,Bacillus,Bacillus proteolyticus,Bacillus proteolyticus,train
+GCF_030908325.1,Bacillus,Bacillus swezeyi,Bacillus swezeyi,train
+GCF_023238245.1,Bacillus,Bacillus rugosus,Bacillus rugosus,train
+GCF_000017885.4,Bacillus,Bacillus pumilus,Bacillus pumilus SAFR-032,train
+GCF_031357045.1,Bacillus,Bacillus tropicus,Bacillus tropicus,train
+GCF_048270625.1,Bacillus,Bacillus haimaensis,Bacillus haimaensis,train
+GCF_023238325.1,Bacillus,Bacillus inaquosorum,Bacillus inaquosorum,train
+GCF_034478925.1,Bacillus,Bacillus licheniformis,Bacillus licheniformis,test
+GCF_034055115.1,Bacillus,Bacillus sonorensis,Bacillus sonorensis,train
+GCF_001191605.1,Bacillus,Bacillus altitudinis,Bacillus altitudinis,train
+GCF_006094295.1,Bacillus,Bacillus cereus,Bacillus cereus ATCC 14579,test
+GCF_056856795.1,Bacillus,Bacillus basilensis,Bacillus basilensis,train
+GCF_012955605.1,Bacillus,Bacillus fonticola,Bacillus fonticola,train
+GCF_977971945.1,Bacillus,Bacillus zhangzhouensis,Bacillus zhangzhouensis,train
+GCF_051628075.1,Bacillus,Bacillus siamensis,Bacillus siamensis,train
+GCF_006494425.2,Bacillus,Bacillus dicomae,Bacillus dicomae,train
+GCF_030292135.1,Bacillus,Bacillus albus,Bacillus albus,train
+GCF_030285945.1,Bacillus,Bacillus arachidis,Bacillus arachidis,train
+GCF_009739945.1,Bacillus,Bacillus luti,Bacillus luti,train
+GCF_052947655.1,Bacillus,Bacillus pretiosus,Bacillus pretiosus,train
+GCF_016605985.1,Bacillus,Bacillus toyonensis,Bacillus toyonensis,train
+GCF_979925865.1,Bacillus,Bacillus haikouensis,Bacillus haikouensis,train
+GCF_001857925.1,Bacillus,Bacillus xiamenensis,Bacillus xiamenensis,train
+GCF_004124315.2,Bacillus,Bacillus cabrialesii,Bacillus cabrialesii,train
+GCF_020861345.1,Bacillus,Bacillus pacificus,Bacillus pacificus,train
+GCF_000227465.1,Bacillus,Bacillus spizizenii,Bacillus spizizenii TU-B-10,train
+GCF_012225885.1,Bacillus,Bacillus tequilensis,Bacillus tequilensis,train
+GCF_039519175.1,Bacillus,Bacillus atrophaeus,Bacillus atrophaeus,train
+GCF_042136375.2,Bacillus,Bacillus altaicus,Bacillus altaicus,train
+GCF_000009045.1,Bacillus,Bacillus subtilis,Bacillus subtilis subsp. subtilis str. 168,train
+GCF_004103615.1,Bacillus,Bacillus glycinifermentans,Bacillus glycinifermentans,train
+GCF_039619585.1,Bacillus,Bacillus safensis,Bacillus safensis,test
+GCF_020519665.1,Bacillus,Bacillus shivajii,Bacillus shivajii,train
+GCF_001050115.1,Bacillus,Bacillus smithii,Bacillus smithii,test
+GCF_019915265.1,Bacillus,Bacillus aquiflavi,Bacillus aquiflavi,train
+GCF_038096195.1,Bacillus,Bacillus paramobilis,Bacillus paramobilis,train
+GCF_018739485.1,Bacillus,Bacillus mycoides,Bacillus mycoides,test
+GCF_014042035.1,Bacillus,Bacillus haynesii,Bacillus haynesii,train
+GCF_002993925.1,Bacillus,Bacillus paralicheniformis,Bacillus paralicheniformis,train
+GCF_040500475.1,Bacillus,Bacillus maqinnsis,Bacillus maqinnsis,train
+GCF_979912685.1,Bacillus,Bacillus infantis,Bacillus infantis,train
+GCF_000017425.1,Bacillus,Bacillus cytotoxicus,Bacillus cytotoxicus NVH 391-98,train
+GCF_000008445.1,Bacillus,Bacillus anthracis,Bacillus anthracis str. 'Ames Ancestor',test
+GCF_025558825.1,Staphylococcus,Staphylococcus delphini,Staphylococcus delphini,train
+GCF_001558775.1,Staphylococcus,Staphylococcus lugdunensis,Staphylococcus lugdunensis,train
+GCF_020883535.1,Staphylococcus,Staphylococcus ratti,Staphylococcus ratti,train
+GCF_025558845.1,Staphylococcus,Staphylococcus ureilyticus,Staphylococcus ureilyticus,test
+GCF_025561465.1,Staphylococcus,Staphylococcus simulans,Staphylococcus simulans,test
+GCF_033597815.3,Staphylococcus,Staphylococcus halotolerans,Staphylococcus halotolerans,test
+GCF_029774255.1,Staphylococcus,Staphylococcus gallinarum,Staphylococcus gallinarum,train
+GCF_039237145.1,Staphylococcus,Staphylococcus parequorum,Staphylococcus parequorum,train
+GCF_003012915.1,Staphylococcus,Staphylococcus felis,Staphylococcus felis,train
+GCF_003718735.1,Staphylococcus,Staphylococcus debuckii,Staphylococcus debuckii,train
+GCF_003812505.1,Staphylococcus,Staphylococcus hominis,Staphylococcus hominis,train
+GCF_025560845.1,Staphylococcus,Staphylococcus arlettae,Staphylococcus arlettae,train
+GCF_029024945.1,Staphylococcus,Staphylococcus succinus,Staphylococcus succinus,train
+GCF_025558325.1,Staphylococcus,Staphylococcus schleiferi,Staphylococcus schleiferi,train
+GCF_900637235.1,Staphylococcus,Staphylococcus condimenti,Staphylococcus condimenti,train
+GCF_000236925.1,Staphylococcus,Staphylococcus argenteus,Staphylococcus argenteus,test
+GCF_900187055.1,Staphylococcus,Staphylococcus simiae,Staphylococcus simiae,train
+GCF_013463155.1,Staphylococcus,Staphylococcus xeri,Staphylococcus xeri,train
+GCF_007814525.1,Staphylococcus,Staphylococcus chromogenes,Staphylococcus chromogenes,train
+GCF_025558425.1,Staphylococcus,Staphylococcus dromedarii,Staphylococcus dromedarii,test
+GCF_016127455.1,Staphylococcus,Staphylococcus equorum,Staphylococcus equorum,train
+GCF_010365305.1,Staphylococcus,Staphylococcus ursi,Staphylococcus ursi,train
+GCF_040739365.1,Staphylococcus,Staphylococcus capitis,Staphylococcus capitis subsp. urealyticus,test
+GCF_016028275.1,Staphylococcus,Staphylococcus carnosus,Staphylococcus carnosus,train
+GCF_043186315.1,Staphylococcus,Staphylococcus massiliensis,Staphylococcus massiliensis,train
+GCF_003019255.1,Staphylococcus,Staphylococcus kloosii,Staphylococcus kloosii,train
+GCF_006094375.1,Staphylococcus,Staphylococcus epidermidis,Staphylococcus epidermidis,train
+GCF_016599795.1,Staphylococcus,Staphylococcus pasteuri,Staphylococcus pasteuri,train
+GCF_002101335.1,Staphylococcus,Staphylococcus lutrae,Staphylococcus lutrae,train
+GCF_011466855.1,Staphylococcus,Staphylococcus agnetis,Staphylococcus agnetis,train
+GCF_030294405.1,Staphylococcus,Staphylococcus casei,Staphylococcus casei,train
+GCF_006094395.1,Staphylococcus,Staphylococcus haemolyticus,Staphylococcus haemolyticus,train
+GCF_034042775.1,Staphylococcus,Staphylococcus pseudintermedius,Staphylococcus pseudintermedius,train
+GCF_000013425.1,Staphylococcus,Staphylococcus aureus,Staphylococcus aureus subsp. aureus NCTC 8325,train
+GCF_003966625.1,Staphylococcus,Staphylococcus caprae,Staphylococcus caprae,train
+GCF_044794325.1,Staphylococcus,Staphylococcus pseudoxylosus,Staphylococcus pseudoxylosus,test
+GCF_016127935.1,Staphylococcus,Staphylococcus pettenkoferi,Staphylococcus pettenkoferi,train
+GCF_002442935.1,Staphylococcus,Staphylococcus nepalensis,Staphylococcus nepalensis,train
+GCF_016127715.1,Staphylococcus,Staphylococcus saccharolyticus,Staphylococcus saccharolyticus,train
+GCF_031297465.1,Staphylococcus,Staphylococcus rostri,Staphylococcus rostri,test
+GCF_016028295.1,Staphylococcus,Staphylococcus auricularis,Staphylococcus auricularis,train
+GCF_015775975.1,Staphylococcus,Staphylococcus lloydii,Staphylococcus lloydii,train
+GCF_003571725.1,Staphylococcus,Staphylococcus warneri,Staphylococcus warneri,train
+GCF_038789205.1,Staphylococcus,Staphylococcus hsinchuensis,Staphylococcus hsinchuensis,test
+GCF_900187005.1,Staphylococcus,Staphylococcus muscae,Staphylococcus muscae,test
+GCF_000816085.1,Staphylococcus,Staphylococcus hyicus,Staphylococcus hyicus,test
+GCF_000010125.1,Staphylococcus,Staphylococcus saprophyticus,Staphylococcus saprophyticus subsp. saprophyticus ATCC 15305 = NCTC 7292,train
+GCF_900636685.1,Staphylococcus,Staphylococcus schweitzeri,Staphylococcus schweitzeri,train
+GCF_900186985.1,Staphylococcus,Staphylococcus piscifermentans,Staphylococcus piscifermentans,train
+GCF_059727625.1,Streptococcus,Streptococcus mobilis,Streptococcus mobilis,train
+GCF_017639855.1,Streptococcus,Streptococcus zhangguiae,Streptococcus zhangguiae,test
+GCF_019048645.1,Streptococcus,Streptococcus mutans,Streptococcus mutans,train
+GCF_013267695.1,Streptococcus,Streptococcus gallolyticus,Streptococcus gallolyticus,train
+GCF_019046945.1,Streptococcus,Streptococcus gordonii,Streptococcus gordonii,train
+GCF_044503215.1,Streptococcus,Streptococcus tangpeifui,Streptococcus tangpeifui,train
+GCF_018603625.2,Streptococcus,Streptococcus mitis,Streptococcus mitis,train
+GCF_900636445.1,Streptococcus,Streptococcus vestibularis,Streptococcus vestibularis,train
+GCF_900475505.1,Streptococcus,Streptococcus sanguinis,Streptococcus sanguinis,train
+GCF_900636575.1,Streptococcus,Streptococcus canis,Streptococcus canis,test
+GCF_018127725.1,Streptococcus,Streptococcus lactarius,Streptococcus lactarius,test
+GCF_037076355.1,Streptococcus,Streptococcus parapneumoniae,Streptococcus parapneumoniae,test
+GCF_949788565.1,Streptococcus,Streptococcus agalactiae,Streptococcus agalactiae,train
+GCF_900475975.1,Streptococcus,Streptococcus intermedius,Streptococcus intermedius,train
+GCF_900475035.1,Streptococcus,Streptococcus pyogenes,Streptococcus pyogenes,test
+GCF_034137685.1,Streptococcus,Streptococcus dentalis,Streptococcus dentalis,train
+GCF_000253315.1,Streptococcus,Streptococcus salivarius,Streptococcus salivarius JIM8777,train
+GCF_900475025.1,Streptococcus,Streptococcus ferus,Streptococcus ferus,train
+GCF_016725005.1,Streptococcus,Streptococcus constellatus,Streptococcus constellatus,test
+GCF_000187935.1,Streptococcus,Streptococcus parauberis,Streptococcus parauberis NCFD 2020,train
+GCF_903886475.1,Streptococcus,Streptococcus thermophilus,Streptococcus thermophilus,train
+GCF_001708305.1,Streptococcus,Streptococcus himalayensis,Streptococcus himalayensis,train
+GCF_000221985.1,Streptococcus,Streptococcus pseudopneumoniae,Streptococcus pseudopneumoniae IS7493,train
+GCF_040836615.1,Streptococcus,Streptococcus nasisuis,Streptococcus nasisuis,train
+GCF_001642085.1,Streptococcus,Streptococcus pantholopis,Streptococcus pantholopis,test
+GCF_021654455.1,Streptococcus,Streptococcus parasuis,Streptococcus parasuis,train
+GCF_900636475.1,Streptococcus,Streptococcus anginosus,Streptococcus anginosus,train
+GCF_041081565.1,Streptococcus,Streptococcus hillyeri,Streptococcus hillyeri,test
+GCF_900475445.1,Streptococcus,Streptococcus cristatus,Streptococcus cristatus ATCC 51100,train
+GCF_900475415.1,Streptococcus,Streptococcus porcinus,Streptococcus porcinus,train
+GCF_001457635.1,Streptococcus,Streptococcus pneumoniae,Streptococcus pneumoniae,train
+GCF_003172995.1,Streptococcus,Streptococcus sobrinus,Streptococcus sobrinus,train
+GCF_019774635.1,Streptococcus,Streptococcus halichoeri,Streptococcus halichoeri,train
+GCF_900636885.1,Streptococcus,Streptococcus urinalis,Streptococcus urinalis,test
+GCF_018137985.1,Streptococcus,Streptococcus oriscaviae,Streptococcus oriscaviae,train
+GCF_059738785.1,Streptococcus,Streptococcus nakanonensis,Streptococcus nakanonensis,train
+GCF_024346585.1,Streptococcus,Streptococcus toyakuensis,Streptococcus toyakuensis,train
+GCF_003627155.1,Streptococcus,Streptococcus gwangjuensis,Streptococcus gwangjuensis,train
+GCF_000026745.1,Streptococcus,Streptococcus suis,Streptococcus suis BM407,train
+GCF_003595525.1,Streptococcus,Streptococcus respiraculi,Streptococcus respiraculi,train
+GCF_000479335.1,Streptococcus,Streptococcus ilei,Streptococcus ilei,train
+GCF_003609975.1,Streptococcus,Streptococcus ruminantium,Streptococcus ruminantium,train
+GCF_008803015.1,Streptococcus,Streptococcus ratti,Streptococcus ratti,train
+GCF_900637075.1,Streptococcus,Streptococcus pseudoporcinus,Streptococcus pseudoporcinus,test
+GCF_001598035.1,Streptococcus,Streptococcus halotolerans,Streptococcus halotolerans,train
+GCF_003086355.1,Streptococcus,Streptococcus chenjunshii,Streptococcus chenjunshii,train
+GCF_016128095.1,Streptococcus,Streptococcus dysgalactiae,Streptococcus dysgalactiae,train
+GCF_032594915.1,Streptococcus,Streptococcus suivaginalis,Streptococcus suivaginalis,test
+GCF_003627135.1,Streptococcus,Streptococcus koreensis,Streptococcus koreensis,train
